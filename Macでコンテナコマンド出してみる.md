@@ -35,7 +35,7 @@ Client certificates are being retrieved from IBM Containers...
 FAILED
 The namespace must be set. Run "cf ic namespace set NAMESPACE" to set the namespace.
 ```
-失敗。namespace設定しろやと言われる。接続する環境ごとに必要なのかも?
+失敗。namespace設定しろやと言われる。
 ```
 $ cf ic namespace set mddmactest
 mddmactest
