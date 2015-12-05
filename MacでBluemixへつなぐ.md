@@ -80,15 +80,44 @@ OK
 
 Plugin name      Version   Command name   Command Help   
 IBM-Containers   0.8.788   ic             IBM Containers plug-in
-   
-$ 
+
+$
 ```
 プラグイン入った。
 
 # Bluemixにログインしてみる
+APIのURLを設定
 ```
-```
+$ cf api https://api.ng.bluemix.net
+Setting api endpoint to https://api.ng.bluemix.net...
+OK
 
- 参考URL
-https://www.ng.bluemix.net/docs/containers/container_cli_cfic.html
+API endpoint:   https://api.ng.bluemix.net (API version: 2.40.0)   
+Not logged in. Use 'cf login' to log in.
+```
+ログインしてみる。
+```
+$ cf login -u hogehome@fuga.com -o hogehome@fuga.com -s dev
+API endpoint: https://api.ng.bluemix.net
+
+Password>
+Authenticating...
+OK
+
+Targeted org hogehome@fuga.com
+
+Targeted space dev
+
+
+
+API endpoint:   https://api.ng.bluemix.net (API version: 2.40.0)   
+User:           hogehome@fuga.com   
+Org:            hogehome@fuga.com   
+Space:          dev   
+$
+```
+いけた!
+
+# 参考URL
+https://www.ng.bluemix.net/docs/containers/container_cli_cfic.html  
 「IBM Containers プラグイン」
