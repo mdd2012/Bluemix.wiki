@@ -1,2 +1,2 @@
-![cfTool1](wiki/image/cfTool-01.png)
+![cfTool1](Bluemix/wiki/image/cfTool-01.png)
 
