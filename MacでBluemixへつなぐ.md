@@ -8,7 +8,9 @@ DockerとVirtualboxなどがセットになっている模様。
   - OS X 64 ビット: https://get.docker.com/builds/Darwin/x86_64/docker-1.8.1
   - OS X 32 ビット: https://get.docker.com/builds/Darwin/i386/docker-1.8.1
 
-途中で、「QuickStart」の選択で"Docker Quickstart Terminal"を選択したら、ターミナルが動いた。
+スクリーンショットは[こちら](MacへDocker Toolboxを入れる)
+
+ちなみに、途中で「QuickStart」の選択で"Docker Quickstart Terminal"を選択したら、ターミナルが動いた。
 ```
 (default) Starting VM...
 Waiting for machine to be running, this may take a few minutes...
