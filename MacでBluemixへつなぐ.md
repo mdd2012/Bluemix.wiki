@@ -53,11 +53,42 @@ Docker version 1.9.1, build a34a1d5
 GitHub リポジトリーから Cloud Foundry CLI バージョン 6.11.3 以降をインストール。
 https://github.com/cloudfoundry/cli/releases
 
-
-cf install-plugin https://static-ice.ng.bluemix.net/ibm-containers-mac
+インストール手順は[こちら](MacへCloudFoundryCLIをインストール)
+で、入った!
+```
+$ cf -v
+cf version 6.14.0+2654a47-2015-11-18
+```
 
 # IBM Containers Cloud Foundry プラグインのインストール
+```
+$ cf install-plugin https://static-ice.ng.bluemix.net/ibm-containers-mac
 
-# 参考URL
+**Attention: Plugins are binaries written by potentially untrusted authors. Install and use plugins at your own risk.**
+
+Do you want to install the plugin https://static-ice.ng.bluemix.net/ibm-containers-mac? (y or n)> y
+
+Attempting to download binary file from internet address...
+9314192 bytes downloaded...
+Installing plugin /var/folders/78/r2n914l555x_93y5f085jf080000gn/T/ibm-containers-mac...
+OK
+Plugin IBM-Containers successfully installed.
+
+$ cf plugins
+Listing Installed Plugins...
+OK
+
+Plugin name      Version   Command name   Command Help   
+IBM-Containers   0.8.788   ic             IBM Containers plug-in
+   
+$ 
+```
+プラグイン入った。
+
+# Bluemixにログインしてみる
+```
+```
+
+ 参考URL
 https://www.ng.bluemix.net/docs/containers/container_cli_cfic.html
 「IBM Containers プラグイン」
