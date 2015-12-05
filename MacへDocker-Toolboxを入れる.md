@@ -1,0 +1,1 @@
+以下は、Docker ToolboxをMacへ入れる際のスクリーンショット
