@@ -1,5 +1,6 @@
-以下は、Docker ToolboxをMacへ入れる際のスクリーンショット
-インストーラーを起動
+以下は、Docker ToolboxをMacへ入れる際のスクリーンショット  
+
+まずは、インストーラーを起動
 ![スクリーンショット1](https://github.com/mdd2012/Bluemix/wiki/image/doker2mac-01.png)
 OverViewのところは、そのまま「続ける」
 ![スクリーンショット2](https://github.com/mdd2012/Bluemix/wiki/image/doker2mac-02.png)
