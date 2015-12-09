@@ -7,7 +7,7 @@ xx.xx.xx.xx
 稼動確認として、Bluemixの仮想マシンにibmcloudユーザーで入って、uptimeコマンドを投げてみる。
 ```
 $ ansible all -m command -a "uptime" -i inventory --private-key=XXXXXXX.pem -u ibmcloud
-159.122.253.215 | success | rc=0 >>
+xxx.xxx.xxx.xxx | success | rc=0 >>
  14:32:50 up 6 min,  3 users,  load average: 0.00, 0.08, 0.05
 ```
 とりあえず動いたらしい。
