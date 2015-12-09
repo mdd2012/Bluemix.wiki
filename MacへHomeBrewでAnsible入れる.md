@@ -5,7 +5,8 @@ Homebrew 0.9.5 (git revision 6105; last commit 2015-12-04)
 $ ansible
 -bash: ansible: command not found
 ```
-Homebrewは入ってるけど、Ansibleは入ってない。
+Homebrewは入ってるけど、Ansibleは入ってない。  
+☆ちなみにHomeBrewはMacのパッケージ管理システム。入れ方はGoogle先生に...
 ```
 $ brew install ansible
 ==> Installing dependencies for ansible: libyaml, openssl
